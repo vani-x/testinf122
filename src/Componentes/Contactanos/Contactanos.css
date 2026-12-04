@@ -1,0 +1,42 @@
+/* Contactanos.css */
+.cont-direccion {
+  display: flex;
+  align-items: baseline;
+}
+
+.container-cont {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  margin: 80px;
+}
+
+.i-cont {
+  font-size: 25px;
+}
+
+.cont-detalle {
+  margin: 20px;
+}
+
+.cont-titulo {
+  font-family: "Open Sans", sans-serif;
+  font-weight: bold;
+  font-size: 35px;
+  border-bottom: 0.5px solid #000;
+  width: 100%;
+}
+
+.detalle-titulo {
+  font-family: "Open Sans", sans-serif;
+  font-weight: bold;
+  font-size: 25px;
+  border-bottom: 1px solid #000;
+  width: 250px;
+}
+
+.p-email {
+  font-size: 18px;
+  font-weight: bold;
+}

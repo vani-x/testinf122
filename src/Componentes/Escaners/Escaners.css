@@ -1,0 +1,34 @@
+.fondo-escaners {
+  background-color: rgb(12, 3, 110);
+  min-height: 75vh;
+  padding: 35px 15px;
+  color: #ffffff;
+}
+
+.escaner-carrusel-box {
+  max-width: 650px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  color: #000000;
+  
+}
+
+.escaner-img {
+  height: 320px;
+  width: 100%;
+  object-fit: contain;
+
+}
+
+
+.escaner-carrusel-box .carousel-indicators {
+  bottom: 40px; 
+  margin-bottom: 0;
+
+}
+.escaner-carrusel-box .carousel-indicators [data-bs-target] {
+  background-color: #1a1a1a; 
+  
+}
